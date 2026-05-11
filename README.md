@@ -16,7 +16,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Mohammed-cheikhi)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cheikhimohamed51@gmail.com)
-[![Profile Views](https://visitcount.itsvg.in/api?id=cheikhi51&icon=6&color=1)](https://visitcount.itsvg.in)
 
 </div>
 
