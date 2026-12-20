@@ -1,134 +1,142 @@
-<div align="center">
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Mohammed%20Cheikhi&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=DevOps%20Engineer%20%C2%B7%20Platform%20Builder%20%C2%B7%20Automation%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" alt="Mohammed Cheikhi" width="100%" />
+</p>
 
-```
-██████╗ ███████╗██╗   ██╗ ██████╗ ██████╗ ███████╗
-██╔══██╗██╔════╝██║   ██║██╔═══██╗██╔══██╗██╔════╝
-██║  ██║█████╗  ██║   ██║██║   ██║██████╔╝███████╗
-██║  ██║██╔══╝  ╚██╗ ██╔╝██║   ██║██╔═══╝ ╚════██║
-██████╔╝███████╗ ╚████╔╝ ╚██████╔╝██║     ███████║
-╚═════╝ ╚══════╝  ╚═══╝   ╚═════╝ ╚═╝     ╚══════╝
-```
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=560&lines=Infrastructure+as+Code+Practitioner;CI%2FCD+Pipeline+Architect;Cloud-Native+%26+Container+Enthusiast;Shift+left%2C+automate+right%2C+monitor+everything." alt="Typing SVG" />
+  </a>
+</p>
 
-# Mohammed Cheikhi
-### DevOps Engineer · Platform Builder · Automation Enthusiast
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Infrastructure+as+Code+Practitioner;CI%2FCD+Pipeline+Architect;Cloud-Native+%26+Container+Enthusiast;Bridging+Dev+%26+Ops+since+day+one)](https://git.io/typing-svg)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Mohammed-cheikhi)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cheikhimohamed51@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/Mohammed-cheikhi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:cheikhimohamed51@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-DevOps%20Internships-2EA043?style=for-the-badge" alt="Open to DevOps internships" />
+</p>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+I'm a **Software Engineering student at ENSIAS** with a strong DevOps focus. I like removing manual toil, speeding up delivery pipelines and building cloud infrastructure that stays up.
+
+- 🔁 Designing **CI/CD pipelines** with Jenkins & GitHub Actions
+- 🏗️ Writing **Infrastructure as Code** with Terraform & Ansible
+- 🐳 Shipping everything in **containers**
+- 📈 Making systems observable with **Prometheus & Grafana**
 
 > *"Automate everything. Monitor everything. Ship faster. Break less."*
 
-I'm a **Software Engineering student at ENSIAS** with a strong DevOps orientation — obsessed with eliminating manual toil, accelerating delivery pipelines, and building resilient cloud infrastructure. I believe in treating infrastructure as code, culture as a multiplier, and automation as a superpower.
+</td>
+<td width="45%" valign="top">
 
 ```yaml
 name: Mohammed Cheikhi
-role: DevOps & Software Engineering Student @ ENSIAS
-focus:
-  - CI/CD Pipeline Design & Automation
-  - Infrastructure as Code (Terraform, Ansible)
-  - Cloud Platforms: AWS · GCP · Firebase
-  - Containerization & Orchestration
-  - Monitoring, Observability & Reliability
-currently_learning:
+school: ENSIAS
+role: DevOps & Software Engineer
+clouds: [AWS, GCP, Firebase]
+learning:
   - Kubernetes & Helm
   - GitOps with ArgoCD
-  - Advanced Prometheus + Grafana Dashboards
-philosophy: "Shift left, automate right, monitor everything."
+  - Advanced Grafana dashboards
+motto: >
+  Infrastructure should be
+  boring. Let the product
+  be exciting.
 ```
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ DevOps Toolbox
+## 🛠️ Tech Stack
 
-### ☁️ Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+<table align="center">
+  <tr>
+    <td align="center" width="170"><b>☁️ Cloud & IaC</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,gcp,firebase,terraform,ansible&perline=10" alt="Cloud and IaC" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🐳 Containers & CI/CD</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,nginx&perline=10" alt="Containers and CI/CD" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊 Observability</b></td>
+    <td><img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=10" alt="Observability" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>💻 Languages & Scripting</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,bash,powershell,js&perline=10" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Backend & Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,react,postgres,mongodb,mysql&perline=10" alt="Backend and databases" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🔧 Tooling</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,gradle,postman&perline=10" alt="Tooling" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🌱 Learning now</b></td>
+    <td><img src="https://skillicons.dev/icons?i=kubernetes&perline=10" alt="Kubernetes" /></td>
+  </tr>
+</table>
 
-### 🐳 Containers & CI/CD
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black)
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Tomcat" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white" alt="Trello" />
+</p>
 
-### 📊 Monitoring & Observability
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
+---
 
-### 💻 Dev & Scripting
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+## 🔄 How I Ship
 
-### ⚙️ Backend & Databases
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-### 🔧 Dev Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+```mermaid
+flowchart LR
+    A["📝 Plan<br/>Agile · IaC"] --> B["🔨 Build<br/>Jenkins · GitHub Actions"]
+    B --> C["🧪 Test<br/>SonarQube · Automated"]
+    C --> D["🚀 Deploy<br/>Terraform · Cloud"]
+    D --> E["⚙️ Operate<br/>Ansible · Docker"]
+    E --> F["📈 Monitor<br/>Prometheus · Grafana"]
+    F -. feedback .-> A
+```
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cheikhi51&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cheikhi51&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top languages" />
+</p>
 
-![Mohammed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=cheikhi51&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
+<p align="center">
+  <img src="https://nirzak-streak-stats.vercel.app/?user=cheikhi51&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=cheikhi51&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cheikhi51&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
-
----
-
-## 🔄 DevOps Philosophy
-
-```
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│    PLAN      │────▶│    BUILD     │────▶│    TEST     │
-│  (Agile/IaC) │     │ (CI/Jenkins/ │     │ (SonarQube/ │
-│              │     │  GitHub Act.)│     │  Automated) │
-└─────────────┘     └──────────────┘     └─────────────┘
-       ▲                                        │
-       │                                        ▼
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│   MONITOR   │◀────│   OPERATE    │◀────│   DEPLOY    │
-│ (Prometheus/ │     │  (Ansible/   │     │ (Terraform/ │
-│   Grafana)  │     │   Docker)    │     │   Cloud)    │
-└─────────────┘     └──────────────┘     └─────────────┘
-```
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cheikhi51&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
+  ⭐ <b>Open to DevOps internships, collaborations & open-source contributions.</b> Let's build something reliable together.
+</p>
 
-*"Infrastructure should be boring. Deployments should be boring. Let the product be exciting."*
-
-⭐ **Open to DevOps internships, collaborations & open-source contributions!**
-
-</div>
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2C5364,50:203A43,100:0F2027&section=footer" alt="" width="100%" />
+</p>
